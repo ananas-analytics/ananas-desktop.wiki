@@ -28,6 +28,9 @@ Response Body:
 
 ## Endpoint
 
+```curl http://localhost:8888/healthcheck```
+Get Healtcheck status
+
 
 ```  
   /v1/jobs/:jobid/poll
