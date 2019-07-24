@@ -2,7 +2,7 @@ Welcome to the ananas-desktop wiki!
 
 [Download Binary](https://ananasanalytics.com/docs/downloads/overview)
 
-[Get Started](http://localhost:3000/docs/user-guide/getting-started)
+[Get Started](https://ananasanalytics.com/docs/user-guide/getting-started)
 
 [User Guide](https://ananasanalytics.com/docs/user-guide/overview)
 
